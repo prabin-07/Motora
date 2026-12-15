@@ -1,0 +1,21 @@
+{
+  "name": "motora",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "prabin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5",
+    "multer": "^2.5.0",
+    "nodemon": "^3.1.14"
+  }
+}
