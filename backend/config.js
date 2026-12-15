@@ -1,11 +1,12 @@
-const mongoose=require("mongoose")
-async function connect() {
+const mongoose = require("mongoose")
+
+async function connect(){
     try{
-    await mongoose.connect(process.env.CONNECTION)
-    console.log(`Database connected at port ${process.env.CONNECTION}`)
-    }catch(error){
-        console.log("Database not connected")
-        console.log(error.massage)
+        await mongoose.connect(process.env.CONNECTION_STRING)
+        console.log("Database Connected")
+    }catch(err){
+        console.log("Database not connected!")
+        console.log(err.message)
     }
 }
 
