@@ -1,13 +1,18 @@
 const express=require("express")
+const cors = require("cors")
 const app=express()
 const connect=require("./config.js")
 const errorHandler = require("./middleware/errorHandler.js")
 const cookieParser = require("cookie-parser")
 require("dotenv").config()
+const port = process.env.PORT;
 
 connect()
+app.use(cors({
+    origin : "http://localhost:5173",
+    credentials:true
+}))
 
-const port = process.env.PORT;
 app.use(cookieParser())
 app.use(express.json())
 app.use(express.urlencoded({extended:true}))
